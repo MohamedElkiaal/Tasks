@@ -20,11 +20,11 @@ int main() {
     ofstream outFile("fruit.txt", ios::app);
     if (!outFile.is_open()) {
         cout << "Error opening fruit.txt for appending" << endl;
-        return 1;
-    }
+        
+    }else{ 
 
     outFile << "Fresh Fruits" << endl;
     outFile.close();
-
+    }
     return 0;
 }
